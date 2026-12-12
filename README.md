@@ -131,3 +131,11 @@ Electron 45 · ssh2 1.17 · electron-builder 26 · 原生 Node.js（`http` / `fs
 ## 声明
 
 本项目为 VibeCoding 实践产物，已完整跑通部署链路。部署到自己的服务器前，请先在后台「备份恢复」导出数据备份；因更新或部署造成的数据问题需自行承担。
+
+## Buy Me a Coffee
+
+如果这个项目对你有帮助，欢迎请我喝杯咖啡 ☕
+
+<p align="center">
+  <img src="./qr-code.jpg" alt="收款码" width="420">
+</p>
