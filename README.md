@@ -1,4 +1,4 @@
-# Auto-Web · 一键建站
+# OneClick-Website · 一键建站
 
 ![VibeCoding](https://img.shields.io/badge/built%20with-Vibe%20Coding-8b5cf6)
 ![Electron](https://img.shields.io/badge/Electron-45-47848f)
@@ -11,7 +11,7 @@
 
 ## 这是什么
 
-Auto-Web 由两部分组成，彼此「枪弹分离」：
+OneClick-Website 由两部分组成，彼此「枪弹分离」：
 
 | 部分 | 说明 |
 | --- | --- |
@@ -43,7 +43,7 @@ Auto-Web 由两部分组成，彼此「枪弹分离」：
 
 ## 下载
 
-前往 [Releases](https://github.com/ColdTheWave/Auto-Web/releases) 下载构建产物：
+前往 [Releases](https://github.com/ColdTheWave/OneClick-Website/releases) 下载构建产物：
 
 | 平台 | 文件 |
 | --- | --- |
@@ -94,7 +94,7 @@ npm run dist:win    # 生成 Windows x64 NSIS 安装包
 ## 目录结构
 
 ```
-Auto-Web/
+OneClick-Website/
 ├── desktop/                  # Electron 桌面应用
 │   ├── main.js               # 主进程：窗口、IPC、任务互斥
 │   ├── preload.js            # contextBridge 白名单 API
