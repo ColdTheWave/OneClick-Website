@@ -1,0 +1,35 @@
+/* 夜航：深色背景 + 暖金强调，适合夜间阅读 */
+:root {
+  color-scheme: dark;
+  --paper: #14161a;
+  --surface: #1b1e24;
+  --ink: #ece7dd;
+  --muted: #9c958a;
+  --line: #2c3038;
+  --accent: #d8a657;
+  --accent-ink: #e8bd75;
+  --header-bg: rgba(20, 22, 26, 0.86);
+  --glow: radial-gradient(60% 100% at 50% 0%, rgba(216, 166, 87, 0.12), transparent 70%);
+  --selection: rgba(216, 166, 87, 0.25);
+  --code-bg: #24272e;
+  --card-shadow: 0 26px 54px -32px rgba(0, 0, 0, 0.85);
+}
+
+.moment-images a,
+.gallery-link {
+  background: #24272e;
+}
+
+.prose blockquote {
+  border-left-color: rgba(216, 166, 87, 0.6);
+}
+
+.alert-error {
+  background: rgba(163, 52, 31, 0.18);
+  border-color: rgba(163, 52, 31, 0.45);
+  color: #f0b3a3;
+}
+
+.lightbox img {
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.9);
+}

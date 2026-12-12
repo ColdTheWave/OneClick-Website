@@ -1,0 +1,32 @@
+/* 墨白：纯白留白、黑白灰、无衬线排版 */
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --ink: #111111;
+  --muted: #6f6f6f;
+  --line: #e8e8e8;
+  --accent: #111111;
+  --accent-ink: #000000;
+  --header-bg: rgba(255, 255, 255, 0.9);
+  --glow: none;
+  --selection: rgba(0, 0, 0, 0.1);
+  --code-bg: #f4f4f4;
+  --serif: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+.site-nav a[aria-current="page"] {
+  border-bottom-color: #111;
+}
+
+.post-item h2,
+.home-hero h1,
+.article-header h1,
+.page-head h1,
+.book-card h2,
+.link-name,
+.radio-head h2,
+.movie-main h2,
+.search-group h2 {
+  letter-spacing: -0.01em;
+}

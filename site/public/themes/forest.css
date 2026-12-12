@@ -1,0 +1,20 @@
+/* 森野：米色纸张 + 墨绿强调，自然安静 */
+:root {
+  color-scheme: light;
+  --paper: #f1f0e4;
+  --surface: #fbfaf1;
+  --ink: #1f2a1c;
+  --muted: #5f6a58;
+  --line: #d9dcc7;
+  --accent: #3f6b4a;
+  --accent-ink: #305539;
+  --header-bg: rgba(241, 240, 228, 0.87);
+  --glow: radial-gradient(60% 100% at 50% 0%, rgba(63, 107, 74, 0.09), transparent 70%);
+  --selection: rgba(63, 107, 74, 0.18);
+  --code-bg: #e4e7d4;
+}
+
+.book-card,
+.link-card {
+  background: rgba(251, 250, 241, 0.8);
+}

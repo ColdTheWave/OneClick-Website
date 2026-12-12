@@ -1,0 +1,14 @@
+{
+  "format": "webby-site",
+  "formatVersion": 1,
+  "id": "webby-official",
+  "name": "官方个人网站",
+  "version": "1.0.0",
+  "description": "零依赖 Node.js 动态个人网站，含文章、动态、相册、电台、书库、影视、文件、留言与后台管理。",
+  "author": "Webby",
+  "homepage": "",
+  "entry": "server.js",
+  "healthPath": "/healthz",
+  "adminPath": "/admin",
+  "minNode": 18
+}

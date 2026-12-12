@@ -1,0 +1,74 @@
+{
+  "name": "webby-deployer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一键把个人网站部署到自己的服务器",
+  "author": "Webby",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack:site": "node scripts/pack-site.js",
+    "dist": "npm run pack:site && electron-builder",
+    "dist:mac": "npm run pack:site && electron-builder --mac",
+    "dist:win": "npm run pack:site && electron-builder --win"
+  },
+  "dependencies": {
+    "ssh2": "^1.17.0"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.webby.deployer",
+    "productName": "一键建站",
+    "icon": "build/icon.png",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/site-package.tar.gz",
+        "to": "site-package.tar.gz"
+      }
+    ],
+    "asarUnpack": [
+      "node_modules/ssh2/**"
+    ],
+    "mac": {
+      "identity": "-",
+      "hardenedRuntime": false,
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "category": "public.app-category.developer-tools"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
