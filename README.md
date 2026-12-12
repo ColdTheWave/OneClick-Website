@@ -47,9 +47,9 @@ Auto-Web 由两部分组成，彼此「枪弹分离」：
 
 | 平台 | 文件 |
 | --- | --- |
-| macOS（Apple Silicon） | `一键建站-1.0.0-arm64.dmg` |
-| macOS（Intel） | `一键建站-1.0.0.dmg` |
-| Windows（x64） | `一键建站 Setup 1.0.0.exe` |
+| macOS（Apple Silicon） | `Auto-Web-1.0.0-arm64.dmg` |
+| macOS（Intel） | `Auto-Web-1.0.0.dmg` |
+| Windows（x64） | `Auto-Web-Setup-1.0.0.exe` |
 | 网站包 | `site-package.tar.gz` |
 
 > macOS 为 ad-hoc 签名，首次打开如被拦截请在「系统设置 → 隐私与安全性」中允许；Windows 未签名会触发 SmartScreen 提示。
