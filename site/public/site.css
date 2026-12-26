@@ -367,6 +367,24 @@ img {
   border-radius: 4px;
 }
 
+.prose pre {
+  margin: 1.6em 0;
+  padding: 16px 18px;
+  overflow-x: auto;
+  background: var(--code-bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  line-height: 1.65;
+}
+
+.prose pre code {
+  display: block;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  white-space: pre;
+}
+
 .prose hr {
   margin: 2.4em 0;
   border: 0;
