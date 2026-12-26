@@ -1,6 +1,6 @@
 {
   "name": "webby-site",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "零依赖 Node.js 个人网站（含管理后台）",
   "main": "server.js",

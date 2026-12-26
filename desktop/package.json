@@ -1,6 +1,6 @@
 {
   "name": "webby-deployer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "一键把个人网站部署到自己的服务器",
   "author": "Webby",
