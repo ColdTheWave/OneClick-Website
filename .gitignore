@@ -6,3 +6,4 @@ site/config.json
 .screenshots/
 .trae-html-share-packages/
 *.log
+blog/
